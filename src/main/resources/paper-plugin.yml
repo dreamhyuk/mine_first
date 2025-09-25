@@ -1,0 +1,4 @@
+name: minecraft_first
+version: '${version}'
+main: org.study.minecraft_first.Minecraft_first
+api-version: '1.20'
